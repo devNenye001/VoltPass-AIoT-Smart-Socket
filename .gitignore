@@ -1,3 +1,4 @@
+# Node / Expo
 node_modules/
 .expo/
 dist/
@@ -10,6 +11,16 @@ npm-debug.*
 *.orig.*
 web-build/
 
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local environment files
+.env
+
 # macOS
 .DS_Store
-
